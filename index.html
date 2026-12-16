@@ -264,20 +264,20 @@
       return '<tr><td style="text-align:left;padding:4px 0;">' + label + '</td><td style="text-align:right;padding:4px 0;">' + esc(value) + "</td></tr>";
     }
     var header = withLogo
-      ? '<div class="c"><img src="' + LOGO + '" alt="FRIDAY GAS &amp; OIL FUEL SERVICE" style="width:520px;height:auto;"></div>'
+      ? '<div class="c"><img src="' + LOGO + '" alt="FRIDAY GAS &amp; OIL FUEL SERVICE" style="width:520px;height:auto;display:block;margin:0 auto;"></div>'
       : '<div class="c" style="font-size:50px;font-weight:bold;font-style:italic;white-space:nowrap;">FRIDAY GAS &amp; OIL</div>' +
         '<div class="c" style="font-size:32px;font-weight:bold;letter-spacing:6px;margin-top:2px;">FUEL SERVICE</div>';
     return '<!DOCTYPE html><html><head><meta charset="utf-8">' +
       '<meta name="viewport" content="width=576">' +
       '<meta name="format-detection" content="telephone=no">' +
       "<style>html,body{margin:0;padding:0;background:#fff;color:#000;}" +
-      '.r{width:576px;box-sizing:border-box;padding:16px 20px 40px;font-family:Arial,Helvetica,sans-serif;color:#000;background:#fff;}' +
+      '.r{width:576px;box-sizing:border-box;padding:0 20px 40px;font-family:Arial,Helvetica,sans-serif;color:#000;background:#fff;}' +
       ".c{text-align:center;}table{width:100%;border-collapse:collapse;font-family:'Courier New',Courier,monospace;font-size:30px;}table{-webkit-text-stroke:0.6px #000;}" +
       '</style></head><body><div class="r">' +
       header +
-      '<hr style="border:none;border-top:2px solid #000;margin:22px 0;">' +
+      '<hr style="border:none;border-top:4px solid #000;margin:22px 0;">' +
       '<div class="c" style="font-size:30px;font-weight:bold;line-height:1.45;">20185 Bennett\'s Valley Hwy<br>Byrnedale, PA<br>814-787-4055</div>' +
-      '<hr style="border:none;border-top:2px solid #000;margin:22px 0;">' +
+      '<hr style="border:none;border-top:4px solid #000;margin:22px 0;">' +
       "<table>" +
       row("PRODUCT:", s.label) +
       row("PRICE/GAL:", s.priceShown) +
